@@ -1,0 +1,121 @@
+{
+  "shelters": [
+    {
+      "id": "1",
+      "name": "Rifugio Il Faro",
+      "city": "Pescara"
+    },
+    {
+      "id": "2",
+      "name": "Oasi Quattro Zampe",
+      "city": "Chieti"
+    },
+    {
+      "id": "3",
+      "name": "Casa di Argo",
+      "city": "Teramo"
+    }
+  ],
+  "dogs": [
+    {
+      "id": "1",
+      "name": "Lilla",
+      "breed": "Meticcio",
+      "ageYears": 3,
+      "size": "media",
+      "vaccinated": true,
+      "shelterId": "1"
+    },
+    {
+      "id": "2",
+      "name": "Rocco",
+      "breed": "Pastore tedesco",
+      "ageYears": 6,
+      "size": "grande",
+      "vaccinated": true,
+      "shelterId": "1"
+    },
+    {
+      "id": "3",
+      "name": "Briciola",
+      "breed": "Chihuahua",
+      "ageYears": 2,
+      "size": "piccola",
+      "vaccinated": true,
+      "shelterId": "1"
+    },
+    {
+      "id": "4",
+      "name": "Zeus",
+      "breed": "Meticcio",
+      "ageYears": 8,
+      "size": "grande",
+      "vaccinated": false,
+      "shelterId": "1"
+    },
+    {
+      "id": "5",
+      "name": "Nina",
+      "breed": "Beagle",
+      "ageYears": 4,
+      "size": "media",
+      "vaccinated": true,
+      "shelterId": "2"
+    },
+    {
+      "id": "6",
+      "name": "Otto",
+      "breed": "Bassotto",
+      "ageYears": 10,
+      "size": "piccola",
+      "vaccinated": true,
+      "shelterId": "2"
+    },
+    {
+      "id": "7",
+      "name": "Maya",
+      "breed": "Labrador",
+      "ageYears": 1,
+      "size": "grande",
+      "vaccinated": false,
+      "shelterId": "2"
+    },
+    {
+      "id": "8",
+      "name": "Tobia",
+      "breed": "Meticcio",
+      "ageYears": 5,
+      "size": "media",
+      "vaccinated": true,
+      "shelterId": "2"
+    },
+    {
+      "id": "9",
+      "name": "Luna",
+      "breed": "Border collie",
+      "ageYears": 3,
+      "size": "media",
+      "vaccinated": true,
+      "shelterId": "3"
+    },
+    {
+      "id": "10",
+      "name": "Pepe",
+      "breed": "Jack Russell",
+      "ageYears": 7,
+      "size": "piccola",
+      "vaccinated": false,
+      "shelterId": "3"
+    },
+    {
+      "id": "11",
+      "name": "Kira",
+      "breed": "Husky",
+      "ageYears": 2,
+      "size": "grande",
+      "vaccinated": true,
+      "shelterId": "3"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
